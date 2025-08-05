@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS</title>
+  </head>
+  <body>
+    <button onclick="var n = 'Hello '; alert(n + 'Baby!')">Click</button>
+    <script>
+      //Practice 1
+      // const fullname = "Red Bora";
+      // const age = 18;
+      // const specialization = "software engineer";
+      // const department = "computer science";
+      // const university = "CADT";
+      // const result = `Hello, my name is ${fullname} ${age}.\nI study ${specialization} in the ${department} department at ${university}.`;
+      // console.log(result);
+
+      // const name = ["Bora", "Viseth", "Khai"];
+      // name.push("Narak");
+      // console.log(name[0]); // Output: Bora
+      // console.log(name[1]); // Output: Viseth
+      // console.log(name[2]); // Output: Khai
+      // console.log(name[3]); // Output: Narak
+      // console.log(name.length); // Output: 4
+      // console.log(name); // Output: [ 'Bora', 'Viseth', 'Khai', 'Narak' ]
+
+      //Practice 2
+      // const prLanguage = ["JavaScript", "C", "C++", "Java", "Python"];
+      // const first1 = `The first programming language is ${prLanguage[0]}.`;
+      // console.log(first1);
+      // const last = `The last programming language is ${prLanguage[4]}`;
+      // console.log(last);
+      // console.log("Before change:\n", prLanguage);
+      // prLanguage[1] = "C#"; // Index 1 is now C#
+      // const second = `The new programming language is ${prLanguage[1]}.`;
+      // console.log(second);
+      // console.log("After change:\n", prLanguage); // Output: [ 'JavaScript', 'C#', 'C++', 'Java', 'Python', 'prlanguage[1]' ]
+
+      //object
+      const person = {
+        name: "Tony Stark",
+        type: "hero",
+        age: 39,
+        technology: "Iron suit",
+      };
+      const result = `${person.name} is a ${person.type} who has ${person.technology}.`;
+      console.log(result);
+      //Add new property
+      person.iq = 268;
+      //Delete property
+      delete person.age; // Remove age property
+      //Update property
+      person.name = "Hawart Stark"; // Change name to Hawart Stark
+      console.log(
+        person.name,
+        "has",
+        person.iq,
+        "IQ.",
+        "and he is",
+        "Tony Stark's Father."
+      );
+
+      const name = "11";
+      console.log("Date Type:", typeof parseInt(name)); // Output: number
+      const number = 3.14;
+      console.log("Float", number);
+      console.log("Integer:", parseInt(number));
+
+      //Print all even number from 1 - 20
+      console.log("Even numbers from 1 to 20:");
+      for (let i = 1; i <= 20; i++) {
+        if (i % 2 == 0) {
+          console.log(i);
+        }
+      }
+      //Print all odd number from 1 - 20
+      console.log("Odd numbers from 1 to 20:");
+      for (let i = 1; i <= 20; i++) {
+        if (i % 2 == 1) {
+          console.log(i);
+        }
+      }
+      const pie = 3;
+      console.log(parseFloat(pie).toFixed(1));
+      //Print all prime number from 1 - 20
+      console.log("Prime numbers from 1 to 20:");
+      for (let i = 2; i <= 20; i++) {
+        let isprime = true;
+        for (let j = 2; j < i; j++) {
+          if (i % j === 0) {
+            isprime = false;
+            break;
+          }
+        }
+        if (isprime) {
+          console.log(i);
+        }
+      }
+    </script>
+  </body>
+</html>
